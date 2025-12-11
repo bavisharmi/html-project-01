@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container" id="loginPage">
+    <h2>Login</h2>
+    <form id="loginForm" onsubmit="handleLogin(event)">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required><br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+        <button type="submit">Login</button>
+    </form>
+</div>
+<div class="container" id="studentInfoPage" style="display:none;">
+    <div class="header">
+        <img src="https://www.bing.com/th/id/OIP.xSHQuEFNEQyLWcVCigqBRQAAAA?w=160&h=211&c=8&rs=1&qlt=90&o=6&cb=ucfimg1&pid=3.1&rm=2&ucfimg=1" alt="Logo">
+        <h1>Student Information</h1>
+    </div>
+
+    <div class="information">
+        <p><strong>Department:</strong> Information Technology</p>
+        <p><strong>Roll No:</strong> 24BIT106</p>
+        <p><strong>Name:</strong> Bavisharmi</p>
+    </div>
+
+    <div class="marks">
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                    <th>Total Marks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sec lab</td>
+                    <td><input type="number" id="marksSecLab" placeholder="Enter Marks"></td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>Dsa lab</td>
+                    <td><input type="number" id="marksDsaLab" placeholder="Enter Marks"></td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>Iot</td>
+                    <td><input type="number" id="marksIot" placeholder="Enter Marks"></td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>Web application</td>
+                    <td><input type="number" id="marksWebApp" placeholder="Enter Marks"></td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>Dsa</td>
+                    <td><input type="number" id="marksDsa" placeholder="Enter Marks"></td>
+                    <td>100</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="result">
+        <button onclick="calculateResult()">Get Result</button>
+        <p id="resultText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
